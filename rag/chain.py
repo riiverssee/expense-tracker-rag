@@ -21,7 +21,8 @@ _vectorstore = Chroma(
     collection_name="expenses",
 )
 
-_llm = ChatGroq(model="llama-3.1-8b-instant", temperature=0)
+# _llm = ChatGroq(model="llama-3.1-8b-instant", temperature=0)
+_llm = ChatGroq(model="openai/gpt-oss-20b", temperature=0)
 
 _prompt = ChatPromptTemplate.from_template(
     """You are a personal finance assistant. Answer the question using ONLY
